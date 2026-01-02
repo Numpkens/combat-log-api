@@ -1,0 +1,34 @@
+[
+  {
+    "timestamp": "2026-01-01T12:00:00Z",
+    "player_name": "Guardian.1234",
+    "skill_id": 101,
+    "skill_name": "True Strike",
+    "damage": 8500,
+    "is_critical": true
+  },
+  {
+    "timestamp": "2026-01-01T12:00:02Z",
+    "player_name": "Necro.5678",
+    "skill_id": 202,
+    "skill_name": "Life Blast",
+    "damage": 4200,
+    "is_critical": false
+  },
+  {
+    "timestamp": "2026-01-01T12:00:05Z",
+    "player_name": "Guardian.1234",
+    "skill_id": 103,
+    "skill_name": "Symbol of Resolution",
+    "damage": 12000,
+    "is_critical": true
+  },
+  {
+    "timestamp": "2026-01-01T12:00:08Z",
+    "player_name": "Thief.9999",
+    "skill_id": 305,
+    "skill_name": "Heartseeker",
+    "damage": 15000,
+    "is_critical": true
+  }
+]
